@@ -1,6 +1,6 @@
 ## Deusald Unity .gitattributes
 ## Author: Adam "Deusald" Orliński
-## Version: 1.2.0
+## Version: 1.3.0
 
 # Auto detect text files and perform LF normalization
 * text=auto
@@ -65,8 +65,32 @@
 *.[mM][eE][tT][aA] 														merge=unityyamlmerge eol=lf
 *.[cC][oO][nN][tT][rR][oO][lL][lL][eE][rR] 								merge=unityyamlmerge eol=lf
 *.[pP][hH][yY][sS][iI][cC][mM][aA][tT][eE][rR][iI][aA][lL]				merge=unityyamlmerge eol=lf
-*.[kK][eE][yY][sS][tT][oO][rR][eE]										merge=unityyamlmerge eol=lf
 *.[gG][uU][iI][sS][kK][iI][nN]											merge=unityyamlmerge eol=lf
+*.[cC][uU][bB][eE][mM][aA][pP]											merge=unityyamlmerge eol=lf
+*.[mM][aA][sS][kK]														merge=unityyamlmerge eol=lf
+*.[fF][lL][aA][rR][eE]													merge=unityyamlmerge eol=lf
+*.[rR][eE][nN][dD][eE][rR][tT][eE][xX][tT][uU][rR][eE]					merge=unityyamlmerge eol=lf
+*.[lL][iI][gG][hH][tT][iI][nN][gG]										merge=unityyamlmerge eol=lf
+*.[pP][rR][eE][sS][eE][tT]												merge=unityyamlmerge eol=lf
+*.[sS][pP][rR][iI][tT][eE][aA][tT][lL][aA][sS]							merge=unityyamlmerge eol=lf
+*.[sS][pP][rR][iI][tT][eE][aA][tT][lL][aA][sS][vV]2						merge=unityyamlmerge eol=lf
+*.[mM][iI][xX][eE][rR]													merge=unityyamlmerge eol=lf
+*.[pP][lL][aA][yY][aA][bB][lL][eE]										merge=unityyamlmerge eol=lf
+*.[sS][iI][gG][nN][aA][lL]												merge=unityyamlmerge eol=lf
+*.[oO][vV][eE][rR][rR][iI][dD][eE][cC][oO][nN][tT][rR][oO][lL][lL][eE][rR]	merge=unityyamlmerge eol=lf
+*.[tT][eE][rR][rR][aA][iI][nN][lL][aA][yY][eE][rR]						merge=unityyamlmerge eol=lf
+*.[bB][rR][uU][sS][hH]													merge=unityyamlmerge eol=lf
+*.[fF][oO][nN][tT][sS][eE][tT][tT][iI][nN][gG][sS]						merge=unityyamlmerge eol=lf
+*.[gG][iI][pP][aA][rR][aA][mM][sS]										merge=unityyamlmerge eol=lf
+*.[vV][fF][xX]															merge=unityyamlmerge eol=lf
+
+
+# Unity JSON assets (text, LF)
+*.[aA][sS][mM][dD][eE][fF]												text eol=lf
+*.[aA][sS][mM][rR][eE][fF]												text eol=lf
+*.[sS][hH][aA][dD][eE][rR][gG][rR][aA][pP][hH]							text eol=lf
+*.[sS][hH][aA][dD][eE][rR][sS][uU][bB][gG][rR][aA][pP][hH]				text eol=lf
+*.[iI][nN][pP][uU][tT][aA][cC][tT][iI][oO][nN][sS]						text eol=lf
 
 
 # Apply Windows/DOS-style CR-LF line-endings on checkout of these files...
@@ -85,13 +109,11 @@
 # No end-of-line conversions are applied (i.e., "-text -diff") to these files...
 *.7[zZ]															filter=lfs diff=lfs merge=lfs -text
 *.[aA][iI]														filter=lfs diff=lfs merge=lfs -text
-*.[aA][nN][iI][mM]												filter=lfs diff=lfs merge=lfs -text
 *.[aA][pP][kK]													filter=lfs diff=lfs merge=lfs -text
 *.[bB][iI][nN]													filter=lfs diff=lfs merge=lfs -text
 *.[bB][mM][pP]													filter=lfs diff=lfs merge=lfs -text
 *.[bB][uU][nN][dD][lL][eE]										filter=lfs diff=lfs merge=lfs -text
 *.[cC][oO][mM]													filter=lfs diff=lfs merge=lfs -text
-*.[cC][uU][bB][eE][mM][aA][pP]									filter=lfs diff=lfs merge=lfs -text
 *.[dD][eE][xX]													filter=lfs diff=lfs merge=lfs -text
 *.[dD][lL][lL]													filter=lfs diff=lfs merge=lfs -text
 *.[dD][yY][lL][iI][bB]											filter=lfs diff=lfs merge=lfs -text
@@ -100,7 +122,6 @@
 *.[eE][xX][rR]													filter=lfs diff=lfs merge=lfs -text
 *.[fF][bB][xX]													filter=lfs diff=lfs merge=lfs -text
 *.[fF][lL][aA]													filter=lfs diff=lfs merge=lfs -text
-*.[fF][lL][aA][rR][eE]											filter=lfs diff=lfs merge=lfs -text
 *.[fF][lL][vV]													filter=lfs diff=lfs merge=lfs -text
 *.[gG][iI][fF]													filter=lfs diff=lfs merge=lfs -text
 *.[gG][zZ]														filter=lfs diff=lfs merge=lfs -text
@@ -109,7 +130,6 @@
 *.[iI][cC][oO]													filter=lfs diff=lfs merge=lfs -text
 *.[jJ][pP][eE][gG]												filter=lfs diff=lfs merge=lfs -text
 *.[jJ][pP][gG]													filter=lfs diff=lfs merge=lfs -text
-*.[mM][aA][sS][kK]												filter=lfs diff=lfs merge=lfs -text
 *.[mM][bB]														filter=lfs diff=lfs merge=lfs -text
 *.[mM][pP]3														filter=lfs diff=lfs merge=lfs -text
 *.[mM][pP]4														filter=lfs diff=lfs merge=lfs -text
@@ -136,15 +156,23 @@
 *.[aA][vV][iI]													filter=lfs diff=lfs merge=lfs -text
 *.[mM][oO][vV]													filter=lfs diff=lfs merge=lfs -text
 *.[mM][kK][vV]													filter=lfs diff=lfs merge=lfs -text
-
-
-*.meta	 filter=UnityMetaFiler
-# git config filter.UnityMetaFiler.clean "sed '/timeCreated:$/'d"
-# git config filter.UnityMetaFiler.smudge cat
-
-*.meta	 filter=UnityProFilter
-# git config filter.UnityProFilter.smudge 'sed "s/licenseType: .*/licenseType: Free/"'
-# git config filter.UnityProFilter.clean 'sed "s/licenseType: .*/licenseType: Free/"'
+*.[wW][eE][bB][mM]												filter=lfs diff=lfs merge=lfs -text
+*.[oO][gG][vV]													filter=lfs diff=lfs merge=lfs -text
+*.[mM]4[aA]														filter=lfs diff=lfs merge=lfs -text
+*.[aA][iI][fF]													filter=lfs diff=lfs merge=lfs -text
+*.[aA][iI][fF][fF]												filter=lfs diff=lfs merge=lfs -text
+*.[oO][tT][fF]													filter=lfs diff=lfs merge=lfs -text
+*.[tT][tT][cC]													filter=lfs diff=lfs merge=lfs -text
+*.[wW][eE][bB][pP]												filter=lfs diff=lfs merge=lfs -text
+*.[bB][lL][eE][nN][dD]											filter=lfs diff=lfs merge=lfs -text
+*.[oO][bB][jJ]													filter=lfs diff=lfs merge=lfs -text
+*.3[dD][sS]														filter=lfs diff=lfs merge=lfs -text
+*.[mM][aA][xX]													filter=lfs diff=lfs merge=lfs -text
+*.[aA][aA][rR]													filter=lfs diff=lfs merge=lfs -text
+*.[aA]															filter=lfs diff=lfs merge=lfs -text
+*.[jJ][aA][rR]													filter=lfs diff=lfs merge=lfs -text
+*.[nN][uU][pP][kK][gG]											filter=lfs diff=lfs merge=lfs -text
+*.[kK][eE][yY][sS][tT][oO][rR][eE]								filter=lfs diff=lfs merge=lfs -text
 
 
 #Lighting data exception
